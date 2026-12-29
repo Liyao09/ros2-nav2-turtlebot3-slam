@@ -62,6 +62,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Evaluation protocol](docs/EVALUATION_PROTOCOL.md)
 - [Scenarios](docs/SCENARIOS.md) - pedestrian scenarios
 - [Metrics](docs/METRICS.md)
+- [Performance](docs/PERFORMANCE.md) - performance measurement
 - [Data logging](docs/DATA.md)
 - [Analysis plan](docs/ANALYSIS.md)
 - [Ablations](docs/ABLATIONS.md)
