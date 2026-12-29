@@ -91,3 +91,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Review process](REVIEW.md) - how changes are reviewed
 
 - [Release process](RELEASE_PROCESS.md) - step-by-step releases
+
+- [Issue triage](ISSUE_TRIAGE.md) - sorting and labeling issues
