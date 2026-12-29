@@ -87,3 +87,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Terminology](TERMINOLOGY.md) - preferred terms
 
 - [Writing guide](WRITING.md) - how to write for this project
+
+- [Review process](REVIEW.md) - how changes are reviewed
