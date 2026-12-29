@@ -88,6 +88,8 @@ All notable changes to this project are recorded here.
 - docs/RETROSPECTIVE.md retrospective template.
 - docs/PLANNING.md planning process and current plan.
 - docs/EXECUTION.md day-to-day execution.
+- docs/FOCUS.md current focus.
+- demo-nav2-avoid-pedestrian.mp4 original DWB dynamic pedestrian baseline demo (not predictive DWB).
 
 ### Changed
 
@@ -95,6 +97,7 @@ All notable changes to this project are recorded here.
 - README documentation index added, linking all docs.
 - docs/INDEX.md updated to include all docs added tonight.
 - README documentation index aligned with docs/INDEX.md.
+- README Demo section updated with the pedestrian baseline video.
 
 ## 2026-12-28
 
