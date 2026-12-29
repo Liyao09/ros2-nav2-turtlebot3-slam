@@ -125,3 +125,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Quality](QUALITY.md) - quality standards
 
 - [Reliability](RELIABILITY.md) - reliability practices
+
+- [Performance](PERFORMANCE.md) - performance measurement
