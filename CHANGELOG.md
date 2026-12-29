@@ -87,6 +87,7 @@ All notable changes to this project are recorded here.
 - docs/WEEKLY_LOG.md weekly log template.
 - docs/RETROSPECTIVE.md retrospective template.
 - docs/PLANNING.md planning process and current plan.
+- docs/EXECUTION.md day-to-day execution.
 
 ### Changed
 
