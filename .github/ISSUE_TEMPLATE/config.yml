@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/Liyao09/ros2-nav2-turtlebot3-slam/blob/main/docs/INDEX.md
+    about: Check the documentation index, FAQ, and troubleshooting guide before opening an issue.
+  - name: Community guide
+    url: https://github.com/Liyao09/ros2-nav2-turtlebot3-slam/blob/main/docs/COMMUNITY.md
+    about: Where to talk, how to get involved, and what behavior is expected.
+  - name: Support
+    url: https://github.com/Liyao09/ros2-nav2-turtlebot3-slam/blob/main/docs/SUPPORT.md
+    about: How support works and what to include in a report.
+  - name: Security policy
+    url: https://github.com/Liyao09/ros2-nav2-turtlebot3-slam/blob/main/SECURITY.md
+    about: Report security problems privately - never in a public issue.
