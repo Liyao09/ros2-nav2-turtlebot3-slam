@@ -41,6 +41,7 @@ All notable changes to this project are recorded here.
 - docs/ARCHITECTURE_DIAGRAM.md with Mermaid system, method, and experiment-loop diagrams.
 - docs/NEXT_STEPS.md immediate checklist, docs/DEMO_SCRIPT.md narration and shot script, docs/INTERVIEW_NOTES.md talking points and Q&A, and docs/PORTFOLIO.md portfolio-ready summary.
 - docs/REVIEWER_GUIDE.md with reading order and review checks.
+- docs/ONBOARDING.md new contributor guide.
 
 ### Changed
 
