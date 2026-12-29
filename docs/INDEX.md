@@ -111,3 +111,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Planning](PLANNING.md) - how planning works
 
 - [Execution](EXECUTION.md) - day-to-day execution
+
+- [Focus](FOCUS.md) - current focus
