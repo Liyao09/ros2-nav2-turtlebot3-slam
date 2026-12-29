@@ -74,6 +74,7 @@ All notable changes to this project are recorded here.
 - docs/PRIVACY.md privacy notes.
 - docs/ACCESSIBILITY.md accessibility notes.
 - docs/I18N.md language policy.
+- docs/TERMINOLOGY.md preferred terms.
 
 ### Changed
 
