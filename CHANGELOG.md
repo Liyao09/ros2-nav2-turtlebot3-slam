@@ -68,6 +68,7 @@ All notable changes to this project are recorded here.
 - .github/ISSUE_TEMPLATE/feature.md feature request template.
 - .github/ISSUE_TEMPLATE/config.yml issue template configuration.
 - .editorconfig editor formatting configuration.
+- .gitattributes line-ending and binary file rules.
 
 ### Changed
 
