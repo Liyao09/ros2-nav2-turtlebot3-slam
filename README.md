@@ -48,6 +48,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Architecture diagrams](docs/ARCHITECTURE_DIAGRAM.md)
 - [Method](docs/METHOD.md) - predictive DWB design
 - [Design decisions](docs/DESIGN_DECISIONS.md)
+- [Decision log](docs/DECISION_LOG.md) - chronological decisions
 - [Parameters](docs/PARAMETERS.md) - DWB parameters
 - [Dependencies](docs/DEPENDENCIES.md)
 
