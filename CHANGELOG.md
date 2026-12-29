@@ -80,6 +80,7 @@ All notable changes to this project are recorded here.
 - docs/RELEASE_PROCESS.md release process.
 - docs/ISSUE_TRIAGE.md issue triage process.
 - docs/LABELS.md label definitions.
+- docs/MILESTONES.md milestone exit criteria.
 
 ### Changed
 
