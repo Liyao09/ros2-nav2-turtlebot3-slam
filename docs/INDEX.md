@@ -105,3 +105,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Meeting notes](MEETING_NOTES.md) - meeting notes template
 
 - [Weekly log](WEEKLY_LOG.md) - weekly log template
+
+- [Retrospective](RETROSPECTIVE.md) - retrospective template
