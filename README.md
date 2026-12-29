@@ -72,6 +72,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Next steps](docs/NEXT_STEPS.md) - immediate checklist
 - [Milestones](docs/MILESTONES.md) - milestone exit criteria
 - [Project board](docs/PROJECT_BOARD.md) - board columns and snapshot
+- [Meeting notes](docs/MEETING_NOTES.md) - meeting notes template
 - [Timeline](docs/TIMELINE.md)
 - [Roadmap](docs/ROADMAP.md) - milestones
 - [Lessons learned](docs/LESSONS.md)
