@@ -85,6 +85,7 @@ All notable changes to this project are recorded here.
 - docs/DECISION_LOG.md chronological decision log.
 - docs/MEETING_NOTES.md meeting notes template.
 - docs/WEEKLY_LOG.md weekly log template.
+- docs/RETROSPECTIVE.md retrospective template.
 
 ### Changed
 
