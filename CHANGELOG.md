@@ -75,6 +75,7 @@ All notable changes to this project are recorded here.
 - docs/ACCESSIBILITY.md accessibility notes.
 - docs/I18N.md language policy.
 - docs/TERMINOLOGY.md preferred terms.
+- docs/WRITING.md writing guide.
 
 ### Changed
 
