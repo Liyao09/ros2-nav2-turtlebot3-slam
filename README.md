@@ -89,6 +89,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Community](docs/COMMUNITY.md) - where to talk and how to get involved
 - [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
+- [Privacy](docs/PRIVACY.md) - data and privacy notes
 - [Governance](docs/GOVERNANCE.md)
 - [Maintenance](docs/MAINTENANCE.md)
 - [Release notes](docs/RELEASE_NOTES.md)
