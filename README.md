@@ -71,6 +71,7 @@ Start with the [documentation index](docs/INDEX.md).
 
 - [Status](docs/STATUS.md) - current state
 - [Focus](docs/FOCUS.md) - current focus
+- [Priorities](docs/PRIORITIES.md) - how work is prioritized
 - [Planning](docs/PLANNING.md) - how planning works
 - [Execution](docs/EXECUTION.md) - day-to-day execution
 - [Next steps](docs/NEXT_STEPS.md) - immediate checklist
