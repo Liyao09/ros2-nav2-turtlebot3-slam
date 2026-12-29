@@ -9,6 +9,7 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Run checklist](CHECKLIST.md)
 - [Troubleshooting](TROUBLESHOOTING.md) - paused Gazebo, RViz software rendering
 - [Demo](DEMO.md) - recording guide
+- [Demo script](DEMO_SCRIPT.md) - narration and shot script
 - [FAQ](FAQ.md)
 - [Glossary](GLOSSARY.md)
 - [Support](SUPPORT.md) - how to get help
@@ -39,6 +40,7 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 ## Project and paper
 
 - [Status](STATUS.md) - current state
+- [Next steps](NEXT_STEPS.md) - immediate checklist
 - [Timeline](TIMELINE.md)
 - [Roadmap](ROADMAP.md) - milestones
 - [Lessons learned](LESSONS.md)
@@ -49,6 +51,8 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [References](REFERENCES.md) - placeholders to verify
 - [Paper outline](PAPER_OUTLINE.md)
 - [Outreach](OUTREACH.md) - plain-language summary
+- [Portfolio](PORTFOLIO.md) - portfolio-ready summary
+- [Interview notes](INTERVIEW_NOTES.md) - talking points and Q&A
 - [Acknowledgments](ACKNOWLEDGMENTS.md)
 - [Ethics and safety](ETHICS_SAFETY.md)
 
