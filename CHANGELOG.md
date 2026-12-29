@@ -95,6 +95,7 @@ All notable changes to this project are recorded here.
 - docs/ASSUMPTIONS.md explicit assumptions.
 - docs/CONSTRAINTS.md hard constraints.
 - docs/QUALITY.md quality standards.
+- docs/RELIABILITY.md reliability practices.
 
 ### Changed
 
