@@ -97,3 +97,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Labels](LABELS.md) - issue and PR labels
 
 - [Milestones](MILESTONES.md) - milestone exit criteria
+
+- [Project board](PROJECT_BOARD.md) - board columns and snapshot
