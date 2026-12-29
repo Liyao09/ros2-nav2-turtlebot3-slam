@@ -88,6 +88,7 @@ Start with the [documentation index](docs/INDEX.md).
 ### Repository and process
 
 - [Contributing](CONTRIBUTING.md)
+- [Review process](docs/REVIEW.md) - how changes are reviewed
 - [Community](docs/COMMUNITY.md) - where to talk and how to get involved
 - [Code of conduct](CODE_OF_CONDUCT.md)
 - [Accessibility](docs/ACCESSIBILITY.md) - accessible docs and media
