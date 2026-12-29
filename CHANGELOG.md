@@ -96,6 +96,7 @@ All notable changes to this project are recorded here.
 - docs/CONSTRAINTS.md hard constraints.
 - docs/QUALITY.md quality standards.
 - docs/RELIABILITY.md reliability practices.
+- docs/PERFORMANCE.md performance measurement.
 
 ### Changed
 
