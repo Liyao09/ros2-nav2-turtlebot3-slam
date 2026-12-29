@@ -4,6 +4,7 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 
 ## Getting started
 
+- [Onboarding](ONBOARDING.md) - new contributor guide
 - [Setup](SETUP.md) - WSL2, Ubuntu, and ROS 2 Lyrical install steps
 - [Scripts and launch commands](../scripts/README.md)
 - [Run checklist](CHECKLIST.md)
