@@ -103,6 +103,7 @@ Start with the [documentation index](docs/INDEX.md).
 
 - [Contributing](CONTRIBUTING.md)
 - [Review process](docs/REVIEW.md) - how changes are reviewed
+- [Quality](docs/QUALITY.md) - quality standards
 - [Issue triage](docs/ISSUE_TRIAGE.md) - sorting and labeling issues
 - [Labels](docs/LABELS.md) - issue and PR labels
 - [Community](docs/COMMUNITY.md) - where to talk and how to get involved
