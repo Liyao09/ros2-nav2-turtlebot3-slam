@@ -93,6 +93,7 @@ All notable changes to this project are recorded here.
 - docs/PRIORITIES.md prioritization rules.
 - docs/TRADEOFFS.md main tradeoffs.
 - docs/ASSUMPTIONS.md explicit assumptions.
+- docs/CONSTRAINTS.md hard constraints.
 
 ### Changed
 
