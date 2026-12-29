@@ -24,6 +24,7 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 
 ### Getting started
 
+- [Onboarding](docs/ONBOARDING.md) - new contributor guide
 - [Setup](docs/SETUP.md) - WSL2, Ubuntu, and ROS 2 Lyrical install steps
 - [Scripts and launch commands](scripts/README.md)
 - [Run checklist](docs/CHECKLIST.md)
