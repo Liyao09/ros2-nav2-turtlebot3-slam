@@ -81,3 +81,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Privacy](PRIVACY.md) - data and privacy notes
 
 - [Accessibility](ACCESSIBILITY.md) - accessible docs and media
+
+- [Internationalization](I18N.md) - language policy
