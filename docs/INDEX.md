@@ -99,3 +99,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Milestones](MILESTONES.md) - milestone exit criteria
 
 - [Project board](PROJECT_BOARD.md) - board columns and snapshot
+
+- [Decision log](DECISION_LOG.md) - chronological decisions
