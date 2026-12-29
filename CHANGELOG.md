@@ -81,6 +81,7 @@ All notable changes to this project are recorded here.
 - docs/ISSUE_TRIAGE.md issue triage process.
 - docs/LABELS.md label definitions.
 - docs/MILESTONES.md milestone exit criteria.
+- docs/PROJECT_BOARD.md project board columns and snapshot.
 
 ### Changed
 
