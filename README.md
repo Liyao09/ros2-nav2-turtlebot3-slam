@@ -50,6 +50,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Method](docs/METHOD.md) - predictive DWB design
 - [Design decisions](docs/DESIGN_DECISIONS.md)
 - [Decision log](docs/DECISION_LOG.md) - chronological decisions
+- [Tradeoffs](docs/TRADEOFFS.md) - main tradeoffs
 - [Parameters](docs/PARAMETERS.md) - DWB parameters
 - [Dependencies](docs/DEPENDENCIES.md)
 
