@@ -1,43 +1,69 @@
 # Documentation Index
 
+All documentation for this project, grouped by purpose. Last updated: 2026-12-29.
+
 ## Getting started
 
 - [Setup](SETUP.md) - WSL2, Ubuntu, and ROS 2 Lyrical install steps
 - [Scripts and launch commands](../scripts/README.md)
 - [Run checklist](CHECKLIST.md)
+- [Troubleshooting](TROUBLESHOOTING.md) - paused Gazebo, RViz software rendering
+- [Demo](DEMO.md) - recording guide
 - [FAQ](FAQ.md)
 - [Glossary](GLOSSARY.md)
+- [Support](SUPPORT.md) - how to get help
 
-## Design
+## Design and method
 
 - [Architecture](ARCHITECTURE.md) - SLAM, Nav2, and DWB pipeline
+- [Architecture diagram](ARCHITECTURE_DIAGRAM.md) - Mermaid diagrams
+- [Method](METHOD.md) - predictive DWB design
+- [Design decisions](DESIGN_DECISIONS.md)
 - [Parameters](PARAMETERS.md) - DWB parameters
-- [Roadmap](ROADMAP.md) - milestones
+- [Dependencies](DEPENDENCIES.md)
 - [Proposal summary](../proposal-summary.md)
 
-## Experiments
+## Experiments and evaluation
 
 - [Scenarios](SCENARIOS.md) - pedestrian scenarios
 - [Experiments](EXPERIMENTS.md) - stratification table
 - [SCI experiment stratification](../SCI实验分档表.md)
+- [Evaluation protocol](EVALUATION_PROTOCOL.md)
+- [Ablations](ABLATIONS.md)
 - [Metrics](METRICS.md) - metric definitions
 - [Data logging format](DATA.md)
 - [Analysis](ANALYSIS.md) - analysis plan
-- [Results](RESULTS.md) - results placeholder
+- [Results](RESULTS.md) - placeholder until experiments run
+- [Figures](FIGURES.md) - planned figures and tables
 
-## Help and sharing
+## Project and paper
 
-- [Troubleshooting](TROUBLESHOOTING.md) - Gazebo pause and RViz software rendering
-- [Demo recording guide](DEMO.md)
-- [Outreach summary](OUTREACH.md)
+- [Status](STATUS.md) - current state
+- [Timeline](TIMELINE.md)
+- [Roadmap](ROADMAP.md) - milestones
+- [Lessons learned](LESSONS.md)
+- [Risks](RISKS.md)
+- [Reproducibility](REPRODUCIBILITY.md)
+- [Related work](RELATED_WORK.md)
+- [Bibliography notes](BIBLIOGRAPHY_NOTES.md)
+- [References](REFERENCES.md) - placeholders to verify
 - [Paper outline](PAPER_OUTLINE.md)
-- [References](REFERENCES.md) - DWB, Nav2, and SLAM paper placeholders
+- [Outreach](OUTREACH.md) - plain-language summary
+- [Acknowledgments](ACKNOWLEDGMENTS.md)
+- [Ethics and safety](ETHICS_SAFETY.md)
 
-## Project
+## Repository and process
 
-- [README](../README.md)
 - [Contributing](../CONTRIBUTING.md)
 - [Code of conduct](../CODE_OF_CONDUCT.md)
-- [Security policy](../SECURITY.md)
+- [Security](../SECURITY.md)
+- [Governance](GOVERNANCE.md)
+- [Maintenance](MAINTENANCE.md)
+- [Release notes](RELEASE_NOTES.md)
+- [Versioning](VERSIONING.md)
+- [Testing](TESTING.md)
+- [Continuous integration](CI.md)
+- [Style guide](STYLE.md)
 - [Changelog](../CHANGELOG.md)
+- [Citation](../CITATION.cff)
 - [License](../LICENSE)
