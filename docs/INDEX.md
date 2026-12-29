@@ -77,3 +77,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Community](COMMUNITY.md) - where to talk and how to get involved
 
 - [License notes](LICENSE_NOTES.md) - licensing in plain language
+
+- [Privacy](PRIVACY.md) - data and privacy notes
