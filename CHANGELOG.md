@@ -72,6 +72,7 @@ All notable changes to this project are recorded here.
 - .github/FUNDING.yml commented placeholder (no funding channels configured).
 - docs/LICENSE_NOTES.md licensing notes.
 - docs/PRIVACY.md privacy notes.
+- docs/ACCESSIBILITY.md accessibility notes.
 
 ### Changed
 
