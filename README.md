@@ -73,6 +73,7 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 - [Outreach](docs/OUTREACH.md) - plain-language summary
 - [Portfolio](docs/PORTFOLIO.md) - portfolio-ready summary
 - [Interview notes](docs/INTERVIEW_NOTES.md) - talking points and Q&A
+- [Reviewer guide](docs/REVIEWER_GUIDE.md) - reading order and review checks
 - [Acknowledgments](docs/ACKNOWLEDGMENTS.md)
 - [Ethics and safety](docs/ETHICS_SAFETY.md)
 
