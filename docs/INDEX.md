@@ -103,3 +103,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Decision log](DECISION_LOG.md) - chronological decisions
 
 - [Meeting notes](MEETING_NOTES.md) - meeting notes template
+
+- [Weekly log](WEEKLY_LOG.md) - weekly log template
