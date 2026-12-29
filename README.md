@@ -38,6 +38,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [FAQ](docs/FAQ.md)
 - [Glossary](docs/GLOSSARY.md)
+- [Terminology](docs/TERMINOLOGY.md) - preferred terms
 - [Support](docs/SUPPORT.md)
 
 ### Design and method
