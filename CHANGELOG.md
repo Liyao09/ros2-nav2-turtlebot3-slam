@@ -69,6 +69,7 @@ All notable changes to this project are recorded here.
 - .github/ISSUE_TEMPLATE/config.yml issue template configuration.
 - .editorconfig editor formatting configuration.
 - .gitattributes line-ending and binary file rules.
+- .github/FUNDING.yml commented placeholder (no funding channels configured).
 
 ### Changed
 
