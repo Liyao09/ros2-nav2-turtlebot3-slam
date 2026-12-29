@@ -85,3 +85,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Internationalization](I18N.md) - language policy
 
 - [Terminology](TERMINOLOGY.md) - preferred terms
+
+- [Writing guide](WRITING.md) - how to write for this project
