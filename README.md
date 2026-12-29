@@ -52,6 +52,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Decision log](docs/DECISION_LOG.md) - chronological decisions
 - [Tradeoffs](docs/TRADEOFFS.md) - main tradeoffs
 - [Assumptions](docs/ASSUMPTIONS.md) - explicit assumptions
+- [Constraints](docs/CONSTRAINTS.md) - hard constraints
 - [Parameters](docs/PARAMETERS.md) - DWB parameters
 - [Dependencies](docs/DEPENDENCIES.md)
 
