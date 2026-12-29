@@ -53,6 +53,7 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Outreach](OUTREACH.md) - plain-language summary
 - [Portfolio](PORTFOLIO.md) - portfolio-ready summary
 - [Interview notes](INTERVIEW_NOTES.md) - talking points and Q&A
+- [Reviewer guide](REVIEWER_GUIDE.md) - reading order and review checks
 - [Acknowledgments](ACKNOWLEDGMENTS.md)
 - [Ethics and safety](ETHICS_SAFETY.md)
 
