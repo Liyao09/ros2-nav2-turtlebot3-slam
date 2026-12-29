@@ -119,3 +119,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Tradeoffs](TRADEOFFS.md) - main tradeoffs
 
 - [Assumptions](ASSUMPTIONS.md) - explicit assumptions
+
+- [Constraints](CONSTRAINTS.md) - hard constraints
