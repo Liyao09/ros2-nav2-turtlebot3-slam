@@ -95,3 +95,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Issue triage](ISSUE_TRIAGE.md) - sorting and labeling issues
 
 - [Labels](LABELS.md) - issue and PR labels
+
+- [Milestones](MILESTONES.md) - milestone exit criteria
