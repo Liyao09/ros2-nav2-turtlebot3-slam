@@ -123,3 +123,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Constraints](CONSTRAINTS.md) - hard constraints
 
 - [Quality](QUALITY.md) - quality standards
+
+- [Reliability](RELIABILITY.md) - reliability practices
