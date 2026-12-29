@@ -99,6 +99,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Changelog](CHANGELOG.md)
 - [Citation](CITATION.cff)
 - [License](LICENSE)
+- [License notes](docs/LICENSE_NOTES.md) - licensing in plain language
 
 ## Contact
 
