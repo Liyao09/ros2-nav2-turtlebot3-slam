@@ -66,6 +66,7 @@ All notable changes to this project are recorded here.
 - docs/ONBOARDING.md new contributor guide.
 - docs/COMMUNITY.md community guide.
 - .github/ISSUE_TEMPLATE/feature.md feature request template.
+- .github/ISSUE_TEMPLATE/config.yml issue template configuration.
 
 ### Changed
 
