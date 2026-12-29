@@ -94,6 +94,7 @@ All notable changes to this project are recorded here.
 - docs/TRADEOFFS.md main tradeoffs.
 - docs/ASSUMPTIONS.md explicit assumptions.
 - docs/CONSTRAINTS.md hard constraints.
+- docs/QUALITY.md quality standards.
 
 ### Changed
 
