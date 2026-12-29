@@ -67,6 +67,7 @@ All notable changes to this project are recorded here.
 - docs/COMMUNITY.md community guide.
 - .github/ISSUE_TEMPLATE/feature.md feature request template.
 - .github/ISSUE_TEMPLATE/config.yml issue template configuration.
+- .editorconfig editor formatting configuration.
 
 ### Changed
 
