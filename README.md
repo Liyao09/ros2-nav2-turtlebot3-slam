@@ -74,6 +74,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Project board](docs/PROJECT_BOARD.md) - board columns and snapshot
 - [Meeting notes](docs/MEETING_NOTES.md) - meeting notes template
 - [Weekly log](docs/WEEKLY_LOG.md) - weekly log template
+- [Retrospective](docs/RETROSPECTIVE.md) - retrospective template
 - [Timeline](docs/TIMELINE.md)
 - [Roadmap](docs/ROADMAP.md) - milestones
 - [Lessons learned](docs/LESSONS.md)
