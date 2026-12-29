@@ -76,6 +76,7 @@ All notable changes to this project are recorded here.
 - docs/I18N.md language policy.
 - docs/TERMINOLOGY.md preferred terms.
 - docs/WRITING.md writing guide.
+- docs/REVIEW.md review process.
 
 ### Changed
 
