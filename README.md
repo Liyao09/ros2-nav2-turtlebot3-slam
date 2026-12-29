@@ -73,6 +73,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Milestones](docs/MILESTONES.md) - milestone exit criteria
 - [Project board](docs/PROJECT_BOARD.md) - board columns and snapshot
 - [Meeting notes](docs/MEETING_NOTES.md) - meeting notes template
+- [Weekly log](docs/WEEKLY_LOG.md) - weekly log template
 - [Timeline](docs/TIMELINE.md)
 - [Roadmap](docs/ROADMAP.md) - milestones
 - [Lessons learned](docs/LESSONS.md)
