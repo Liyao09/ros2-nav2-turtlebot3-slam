@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ros2-nav2-turtlebot3-slam: ROS 2 Autonomous Navigation with TurtleBot3"
+abstract: "ROS 2 autonomous navigation with TurtleBot3 using Nav2 and SLAM Toolbox in Gazebo simulation, with a planned predictive DWB variant for dynamic obstacle avoidance in corridor navigation."
+type: software
+authors:
+  - name: "Liyao09"
+repository-code: "https://github.com/Liyao09/ros2-nav2-turtlebot3-slam"
+url: "https://github.com/Liyao09/ros2-nav2-turtlebot3-slam"
+license: MIT
+date-released: 2026-12-29
+keywords:
+  - ros2
+  - nav2
+  - slam
+  - turtlebot3
+  - dwb
+  - dynamic obstacle avoidance
