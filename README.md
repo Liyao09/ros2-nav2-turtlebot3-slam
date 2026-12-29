@@ -29,6 +29,7 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 - [Run checklist](docs/CHECKLIST.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md) - paused Gazebo, RViz software rendering
 - [Demo](docs/DEMO.md) - recording guide
+- [Demo script](docs/DEMO_SCRIPT.md) - narration and shot script
 - [FAQ](docs/FAQ.md)
 - [Glossary](docs/GLOSSARY.md)
 - [Support](docs/SUPPORT.md) - how to get help
@@ -59,6 +60,7 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 ### Project and paper
 
 - [Status](docs/STATUS.md) - current state
+- [Next steps](docs/NEXT_STEPS.md) - immediate checklist
 - [Timeline](docs/TIMELINE.md)
 - [Roadmap](docs/ROADMAP.md) - milestones
 - [Lessons learned](docs/LESSONS.md)
@@ -69,6 +71,8 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 - [References](docs/REFERENCES.md) - placeholders to verify
 - [Paper outline](docs/PAPER_OUTLINE.md)
 - [Outreach](docs/OUTREACH.md) - plain-language summary
+- [Portfolio](docs/PORTFOLIO.md) - portfolio-ready summary
+- [Interview notes](docs/INTERVIEW_NOTES.md) - talking points and Q&A
 - [Acknowledgments](docs/ACKNOWLEDGMENTS.md)
 - [Ethics and safety](docs/ETHICS_SAFETY.md)
 
