@@ -65,6 +65,7 @@ All notable changes to this project are recorded here.
 - docs/REVIEWER_GUIDE.md reading order and review checks.
 - docs/ONBOARDING.md new contributor guide.
 - docs/COMMUNITY.md community guide.
+- .github/ISSUE_TEMPLATE/feature.md feature request template.
 
 ### Changed
 
