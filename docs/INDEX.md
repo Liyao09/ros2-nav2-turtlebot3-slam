@@ -101,3 +101,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Project board](PROJECT_BOARD.md) - board columns and snapshot
 
 - [Decision log](DECISION_LOG.md) - chronological decisions
+
+- [Meeting notes](MEETING_NOTES.md) - meeting notes template
