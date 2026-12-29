@@ -88,6 +88,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Contributing](CONTRIBUTING.md)
 - [Community](docs/COMMUNITY.md) - where to talk and how to get involved
 - [Code of conduct](CODE_OF_CONDUCT.md)
+- [Accessibility](docs/ACCESSIBILITY.md) - accessible docs and media
 - [Security](SECURITY.md)
 - [Privacy](docs/PRIVACY.md) - data and privacy notes
 - [Governance](docs/GOVERNANCE.md)
