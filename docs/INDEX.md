@@ -83,3 +83,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Accessibility](ACCESSIBILITY.md) - accessible docs and media
 
 - [Internationalization](I18N.md) - language policy
+
+- [Terminology](TERMINOLOGY.md) - preferred terms
