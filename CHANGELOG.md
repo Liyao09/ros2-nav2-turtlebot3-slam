@@ -71,6 +71,7 @@ All notable changes to this project are recorded here.
 - .gitattributes line-ending and binary file rules.
 - .github/FUNDING.yml commented placeholder (no funding channels configured).
 - docs/LICENSE_NOTES.md licensing notes.
+- docs/PRIVACY.md privacy notes.
 
 ### Changed
 
