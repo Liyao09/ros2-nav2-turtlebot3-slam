@@ -98,6 +98,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [Governance](docs/GOVERNANCE.md)
 - [Maintenance](docs/MAINTENANCE.md)
 - [Release notes](docs/RELEASE_NOTES.md)
+- [Release process](docs/RELEASE_PROCESS.md) - step-by-step releases
 - [Versioning](docs/VERSIONING.md)
 - [Testing](docs/TESTING.md)
 - [Continuous integration](docs/CI.md)
