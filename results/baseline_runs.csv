@@ -1,2 +1,2 @@
 date,variant,scenario,pedestrians,pedestrian_speed_mps,goal_reached,collision,time_to_goal_s,min_distance_m,notes,video
-2026-12-29,stock DWB,dynamic pedestrian crossing,1,,yes,no,,,,single baseline run; exact speed/time/min-distance not recorded,demo-nav2-avoid-pedestrian.mp4
+2026-12-29,stock DWB,dynamic pedestrian crossing,1,0.48,yes,no,,,,single baseline run; nominal pedestrian speed from script step/sleep; exact speed/time/min-distance not recorded,demo-nav2-avoid-pedestrian.mp4
