@@ -1,62 +1,67 @@
 # ROS 2 Autonomous Navigation with TurtleBot3
 
-Autonomous navigation in simulation using ROS 2, Nav2, SLAM Toolbox and Gazebo. The robot builds a map while navigating and reaches goals set in RViz.
+Autonomous navigation and mapping with TurtleBot3 in Gazebo simulation using ROS 2, Nav2, and SLAM Toolbox.
 
 ## Demo
 
-Demo video: see the mp4 file in this repository. See [docs/DEMO.md](docs/DEMO.md) for the recording guide.
+A demo video is included in this repository: `8edfde8a49f4a94b596f63dd92bd6bbb.mp4`.
 
 ## Stack
 
-ROS 2, Nav2, SLAM Toolbox, TurtleBot3, Gazebo, RViz.
+- ROS 2
+- Nav2 (DWB local controller)
+- SLAM Toolbox
+- TurtleBot3
+- Gazebo simulation
 
 ## Results
 
-3 goals reached in simulation. Experiment results will be recorded in [docs/RESULTS.md](docs/RESULTS.md).
+Baseline simulation: 3 goals reached.
 
 ## Roadmap
 
-Dynamic obstacle avoidance with pedestrian motion prediction: DWB dynamic obstacle prediction 1-2s, lidar multi-frame velocity. See [docs/ROADMAP.md](docs/ROADMAP.md) and [proposal-summary.md](proposal-summary.md).
+- Dynamic obstacle prediction for DWB (1-2s horizon, lidar multi-frame velocity estimation)
+- Stratified corridor experiments with oncoming pedestrians
 
 ## Documentation
 
-Full index: [docs/INDEX.md](docs/INDEX.md).
+Start with the [documentation index](docs/INDEX.md).
 
 ### Getting started
 
 - [Onboarding](docs/ONBOARDING.md) - new contributor guide
-- [Setup](docs/SETUP.md) - WSL2, Ubuntu, and ROS 2 Lyrical install steps
-- [Scripts and launch commands](scripts/README.md)
+- [Setup](docs/SETUP.md) - WSL2, Ubuntu, ROS 2 Lyrical
+- [Launch commands](scripts/README.md)
+- [Demo recording guide](docs/DEMO.md)
+- [Demo script](docs/DEMO_SCRIPT.md) - narration and shot list
 - [Run checklist](docs/CHECKLIST.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md) - paused Gazebo, RViz software rendering
-- [Demo](docs/DEMO.md) - recording guide
-- [Demo script](docs/DEMO_SCRIPT.md) - narration and shot script
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [FAQ](docs/FAQ.md)
 - [Glossary](docs/GLOSSARY.md)
-- [Support](docs/SUPPORT.md) - how to get help
+- [Support](docs/SUPPORT.md)
 
 ### Design and method
 
-- [Architecture](docs/ARCHITECTURE.md) - SLAM, Nav2, and DWB pipeline
-- [Architecture diagram](docs/ARCHITECTURE_DIAGRAM.md) - Mermaid diagrams
+- [Architecture](docs/ARCHITECTURE.md) - SLAM, Nav2, DWB pipeline
+- [Architecture diagrams](docs/ARCHITECTURE_DIAGRAM.md)
 - [Method](docs/METHOD.md) - predictive DWB design
 - [Design decisions](docs/DESIGN_DECISIONS.md)
 - [Parameters](docs/PARAMETERS.md) - DWB parameters
 - [Dependencies](docs/DEPENDENCIES.md)
-- [Proposal summary](proposal-summary.md)
 
 ### Experiments and evaluation
 
-- [Scenarios](docs/SCENARIOS.md) - pedestrian scenarios
 - [Experiments](docs/EXPERIMENTS.md) - stratification table
-- [SCI experiment stratification](SCI实验分档表.md)
 - [Evaluation protocol](docs/EVALUATION_PROTOCOL.md)
+- [Scenarios](docs/SCENARIOS.md) - pedestrian scenarios
+- [Metrics](docs/METRICS.md)
+- [Data logging](docs/DATA.md)
+- [Analysis plan](docs/ANALYSIS.md)
 - [Ablations](docs/ABLATIONS.md)
-- [Metrics](docs/METRICS.md) - metric definitions
-- [Data logging format](docs/DATA.md)
-- [Analysis](docs/ANALYSIS.md) - analysis plan
-- [Results](docs/RESULTS.md) - placeholder until experiments run
-- [Figures](docs/FIGURES.md) - planned figures and tables
+- [Figures](docs/FIGURES.md)
+- [Results](docs/RESULTS.md) - placeholder
+- [SCI实验分档表](SCI实验分档表.md)
+- [Proposal summary](proposal-summary.md)
 
 ### Project and paper
 
@@ -81,6 +86,7 @@ Full index: [docs/INDEX.md](docs/INDEX.md).
 ### Repository and process
 
 - [Contributing](CONTRIBUTING.md)
+- [Community](docs/COMMUNITY.md) - where to talk and how to get involved
 - [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
 - [Governance](docs/GOVERNANCE.md)
