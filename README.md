@@ -4,7 +4,8 @@ Autonomous navigation and mapping with TurtleBot3 in Gazebo simulation using ROS
 
 ## Demo
 
-A demo video is included in this repository: `8edfde8a49f4a94b596f63dd92bd6bbb.mp4`.
+- `demo-nav2-avoid-pedestrian.mp4` - original DWB dynamic pedestrian baseline: stock DWB avoiding a moving pedestrian in simulation. This is the baseline, not the predictive DWB variant (planned, see Roadmap).
+- `8edfde8a49f4a94b596f63dd92bd6bbb.mp4` - earlier baseline demo video.
 
 ## Stack
 
@@ -69,6 +70,7 @@ Start with the [documentation index](docs/INDEX.md).
 ### Project and paper
 
 - [Status](docs/STATUS.md) - current state
+- [Focus](docs/FOCUS.md) - current focus
 - [Planning](docs/PLANNING.md) - how planning works
 - [Execution](docs/EXECUTION.md) - day-to-day execution
 - [Next steps](docs/NEXT_STEPS.md) - immediate checklist
