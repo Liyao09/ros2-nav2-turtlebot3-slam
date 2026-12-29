@@ -77,6 +77,7 @@ All notable changes to this project are recorded here.
 - docs/TERMINOLOGY.md preferred terms.
 - docs/WRITING.md writing guide.
 - docs/REVIEW.md review process.
+- docs/RELEASE_PROCESS.md release process.
 
 ### Changed
 
