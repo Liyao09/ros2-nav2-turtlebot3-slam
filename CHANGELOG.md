@@ -39,6 +39,7 @@ All notable changes to this project are recorded here.
 - docs/TESTING.md and docs/CI.md.
 - docs/STYLE.md, docs/VERSIONING.md, and docs/DEPENDENCIES.md.
 - docs/ARCHITECTURE_DIAGRAM.md with Mermaid system, method, and experiment-loop diagrams.
+- docs/NEXT_STEPS.md immediate checklist, docs/DEMO_SCRIPT.md narration and shot script, docs/INTERVIEW_NOTES.md talking points and Q&A, and docs/PORTFOLIO.md portfolio-ready summary.
 
 ### Changed
 
