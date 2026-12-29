@@ -86,6 +86,7 @@ All notable changes to this project are recorded here.
 - docs/MEETING_NOTES.md meeting notes template.
 - docs/WEEKLY_LOG.md weekly log template.
 - docs/RETROSPECTIVE.md retrospective template.
+- docs/PLANNING.md planning process and current plan.
 
 ### Changed
 
