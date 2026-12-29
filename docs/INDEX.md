@@ -115,3 +115,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Focus](FOCUS.md) - current focus
 
 - [Priorities](PRIORITIES.md) - how work is prioritized
+
+- [Tradeoffs](TRADEOFFS.md) - main tradeoffs
