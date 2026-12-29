@@ -1,13 +1,8 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+All notable changes to this project are recorded here.
 
 ## Unreleased
-
-- Dynamic obstacle avoidance with pedestrian motion prediction (DWB dynamic obstacle prediction 1-2s, lidar multi-frame velocity); ROS code to be added when run.
-- Fill in docs/RESULTS.md after running the experiments.
-
-## 2026-12-29
 
 ### Added
 
@@ -15,7 +10,7 @@ All notable changes to this project will be documented in this file.
 - Repository About description and topics: ros2, nav2, slam, turtlebot3.
 - MIT LICENSE and .gitignore (ROS template).
 - docs/ARCHITECTURE.md describing the SLAM, Nav2, and DWB pipeline.
-- docs/EXPERIMENTS.md with the 9-tier stratification table (1/3/5 pedestrians, 0.5/1.0/1.5 m/s, 10 runs per tier per variant).
+- docs/EXPERIMENTS.md with the 9-tier stratification table (1/3/5 pedestrians, 0.5/1.0/1.5 m/s, 10 runs per tier).
 - CONTRIBUTING.md and docs/SETUP.md with WSL2, Ubuntu, and ROS 2 Lyrical install steps.
 - docs/TROUBLESHOOTING.md covering Gazebo (gz) starting paused and RViz software rendering.
 - docs/RESULTS.md placeholder.
@@ -32,14 +27,28 @@ All notable changes to this project will be documented in this file.
 - .github/pull_request_template.md.
 - docs/GLOSSARY.md, docs/DATA.md logging format, and docs/ANALYSIS.md analysis plan.
 - docs/PAPER_OUTLINE.md, docs/OUTREACH.md summary, docs/CHECKLIST.md run checklist, and docs/INDEX.md documentation index.
+- docs/STATUS.md (current status) and docs/TIMELINE.md.
+- docs/LESSONS.md, docs/DESIGN_DECISIONS.md, and docs/RISKS.md.
+- docs/REPRODUCIBILITY.md, docs/ETHICS_SAFETY.md, and docs/ACKNOWLEDGMENTS.md.
+- CITATION.cff with Citation File Format 1.2.0 metadata.
+- docs/BIBLIOGRAPHY_NOTES.md and docs/RELATED_WORK.md.
+- docs/METHOD.md describing the predictive DWB design.
+- docs/EVALUATION_PROTOCOL.md and docs/ABLATIONS.md.
+- docs/FIGURES.md with planned figures and tables.
+- docs/RELEASE_NOTES.md, docs/SUPPORT.md, docs/MAINTENANCE.md, and docs/GOVERNANCE.md.
+- docs/TESTING.md and docs/CI.md.
+- docs/STYLE.md, docs/VERSIONING.md, and docs/DEPENDENCIES.md.
+- docs/ARCHITECTURE_DIAGRAM.md with Mermaid system, method, and experiment-loop diagrams.
 
 ### Changed
 
 - Improved README with Demo, Stack, Results (3 goals reached), Roadmap, and Contact sections.
 - Added a Documentation index to the README linking all docs.
+- docs/INDEX.md updated to include all documentation, grouped by purpose.
+- README documentation index updated to match docs/INDEX.md.
 
 ## 2026-12-28
 
 ### Added
 
-- Initial README and demo video of ROS 2 autonomous navigation with TurtleBot3, Nav2, and SLAM Toolbox in Gazebo simulation.
+- Initial README and demo video of ROS 2 autonomous navigation with TurtleBot3, Nav2, and SLAM Toolbox in Gazebo.
