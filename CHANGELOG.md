@@ -73,6 +73,7 @@ All notable changes to this project are recorded here.
 - docs/LICENSE_NOTES.md licensing notes.
 - docs/PRIVACY.md privacy notes.
 - docs/ACCESSIBILITY.md accessibility notes.
+- docs/I18N.md language policy.
 
 ### Changed
 
