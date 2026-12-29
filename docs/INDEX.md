@@ -117,3 +117,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Priorities](PRIORITIES.md) - how work is prioritized
 
 - [Tradeoffs](TRADEOFFS.md) - main tradeoffs
+
+- [Assumptions](ASSUMPTIONS.md) - explicit assumptions
