@@ -79,6 +79,7 @@ All notable changes to this project are recorded here.
 - docs/REVIEW.md review process.
 - docs/RELEASE_PROCESS.md release process.
 - docs/ISSUE_TRIAGE.md issue triage process.
+- docs/LABELS.md label definitions.
 
 ### Changed
 
