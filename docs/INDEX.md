@@ -93,3 +93,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Release process](RELEASE_PROCESS.md) - step-by-step releases
 
 - [Issue triage](ISSUE_TRIAGE.md) - sorting and labeling issues
+
+- [Labels](LABELS.md) - issue and PR labels
