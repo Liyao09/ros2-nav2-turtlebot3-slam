@@ -69,6 +69,7 @@ Start with the [documentation index](docs/INDEX.md).
 ### Project and paper
 
 - [Status](docs/STATUS.md) - current state
+- [Planning](docs/PLANNING.md) - how planning works
 - [Next steps](docs/NEXT_STEPS.md) - immediate checklist
 - [Milestones](docs/MILESTONES.md) - milestone exit criteria
 - [Project board](docs/PROJECT_BOARD.md) - board columns and snapshot
