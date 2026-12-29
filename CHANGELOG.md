@@ -82,6 +82,7 @@ All notable changes to this project are recorded here.
 - docs/LABELS.md label definitions.
 - docs/MILESTONES.md milestone exit criteria.
 - docs/PROJECT_BOARD.md project board columns and snapshot.
+- docs/DECISION_LOG.md chronological decision log.
 
 ### Changed
 
