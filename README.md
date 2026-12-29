@@ -39,6 +39,7 @@ Start with the [documentation index](docs/INDEX.md).
 - [FAQ](docs/FAQ.md)
 - [Glossary](docs/GLOSSARY.md)
 - [Terminology](docs/TERMINOLOGY.md) - preferred terms
+- [Writing guide](docs/WRITING.md) - how to write for this project
 - [Support](docs/SUPPORT.md)
 
 ### Design and method
