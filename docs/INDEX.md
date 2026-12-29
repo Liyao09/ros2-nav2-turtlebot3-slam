@@ -89,3 +89,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Writing guide](WRITING.md) - how to write for this project
 
 - [Review process](REVIEW.md) - how changes are reviewed
+
+- [Release process](RELEASE_PROCESS.md) - step-by-step releases
