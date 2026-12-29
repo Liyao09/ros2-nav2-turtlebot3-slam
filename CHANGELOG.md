@@ -91,6 +91,7 @@ All notable changes to this project are recorded here.
 - docs/FOCUS.md current focus.
 - demo-nav2-avoid-pedestrian.mp4 original DWB dynamic pedestrian baseline demo (not predictive DWB).
 - docs/PRIORITIES.md prioritization rules.
+- docs/TRADEOFFS.md main tradeoffs.
 
 ### Changed
 
