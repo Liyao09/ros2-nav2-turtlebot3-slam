@@ -107,3 +107,5 @@ All documentation for this project, grouped by purpose. Last updated: 2026-12-29
 - [Weekly log](WEEKLY_LOG.md) - weekly log template
 
 - [Retrospective](RETROSPECTIVE.md) - retrospective template
+
+- [Planning](PLANNING.md) - how planning works
