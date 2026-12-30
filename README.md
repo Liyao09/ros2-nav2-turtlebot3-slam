@@ -46,6 +46,8 @@ Baseline simulation: 3 navigation goals reached. A dynamic-pedestrian baseline d
 - [Status](docs/STATUS.md) - current state
 - [Next steps](docs/NEXT_STEPS.md) - immediate checklist
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Reproduce the DWB baseline](docs/REPRODUCE.md) - exact launch, pedestrian spawn, and goal commands
+- [Baseline results record](results/README.md) - how baseline trials are recorded in `results/baseline_runs.csv`
 - [Proposal summary](proposal-summary.md)
 
 ## Contact
