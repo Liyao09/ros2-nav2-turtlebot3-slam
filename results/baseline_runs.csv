@@ -1,2 +1,5 @@
 date,variant,scenario,pedestrians,pedestrian_speed_mps,goal_reached,collision,time_to_goal_s,min_distance_m,notes,video
-2026-12-29,stock DWB,dynamic pedestrian crossing,1,0.48,yes,no,,,,single baseline run; nominal pedestrian speed from script step/sleep; exact speed/time/min-distance not recorded,demo-nav2-avoid-pedestrian.mp4
+2026-12-29,stock DWB,dynamic pedestrian crossing,1,0.48,yes,no,,,"single baseline run; nominal pedestrian speed from script step/sleep; exact speed/time/min-distance not recorded",demo-nav2-avoid-pedestrian.mp4
+2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,36,,"run 1 of 3; recoveries 4; oscillation near pillars and pedestrian; distance remaining 0.05 m",
+2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,15,,"run 2 of 3; recoveries 0; smooth run; distance remaining 0.18 m",
+2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,11,,"run 3 of 3; recoveries 0; distance remaining 0.24 m",
