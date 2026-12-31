@@ -11,31 +11,40 @@ A small student project: TurtleBot3 navigation and mapping in Gazebo, using ROS 
 
 - Simulation only (Gazebo); no hardware validation has been done.
 - Baseline: 3 navigation goals reached in simulation.
-- One dynamic-pedestrian baseline demo completed with stock DWB.
-- The predictive critic described below is designed but not yet implemented; it is not running in the demo above.
+- One dynamic-pedestrian baseline demo recorded.
+- Predictive prototype implemented on 2027-01-01 (see below); it is not yet better than the stock DWB baseline.
 
-## Baseline results
+## What's in this repo
 
-The stock-DWB baseline is recorded in `results/baseline_runs.csv`. So far that is a single run (2026-12-29) in which the robot reached the goal with no collision, against one pedestrian moving at a nominal ~0.48 m/s. The pedestrian speed is the nominal value from the motion script, and time-to-goal and minimum distance were not recorded for that run, so it is not yet a measured baseline table. There are no predictive-variant results yet. On 2027-01-01, three formal same-route stock DWB runs (start (-0.5, 0) to goal (2.5, -1), pedestrian crossing at x=1.2) all reached the goal in 36s (4 recoveries), 15s and 11s; recorded in `results/baseline_runs.csv`.
+- `demo-nav2-avoid-pedestrian.mp4` — baseline dynamic-pedestrian avoidance demo.
+- `8edfde8a49f4a94b596f63dd92bd6bbb.mp4` — earlier baseline demo.
+- `LICENSE` — MIT.
+- `scripts/ped_track_gt.py`, `scripts/ped_predict_pub.py`, `scripts/ped_pred_cloud.py` — predictive prototype scripts.
+- `results/predictive_runs.csv` and `results/baseline_vs_predictive.md` — predictive run data and comparison with the baseline.
 
-## Planned improvement: predictive critic
+The videos are baseline recordings of stock Nav2 DWB in Gazebo.
 
-Next step: add a predictive critic to DWB that scores trajectories by where a moving pedestrian is expected to be over a short time horizon, rather than only where it is now. The aim is earlier, smoother avoidance of moving obstacles. This is a design at this stage — no code for it is in this repo yet, and it has not been tested against the baseline.
+## Baseline notes
 
-## Stack
+Stock Nav2 DWB was run against one pedestrian moving at about 0.96 m/s. Time-to-goal and minimum distance to the pedestrian were not recorded as formal metrics for the demo video. Three formal same-route stock DWB runs took 36 s, 15 s, and 11 s.
 
-- ROS 2, Nav2 (DWB local planner), SLAM Toolbox, TurtleBot3, Gazebo
+## Predictive prototype (implemented 2027-01-01)
+
+A first prototype is now implemented: ground-truth pedestrian tracking (`scripts/ped_track_gt.py`), a 1 s constant-velocity prediction (`scripts/ped_predict_pub.py`), and injection of that prediction as a point cloud into the local costmap (`scripts/ped_pred_cloud.py`). This uses simulator ground truth, not real perception, so it is only a prototype.
+
+In three same-route runs it took 17.6 s, 18.4 s, and 49.8 s; the third run had a spin failure. So it is not yet better than the stock DWB baseline (36 s / 15 s / 11 s). Details are in `results/predictive_runs.csv` and `results/baseline_vs_predictive.md`.
 
 ## How to run
 
-1. Launch the TurtleBot3 Gazebo world.
-2. Bring up SLAM Toolbox and Nav2 with the TurtleBot3 configuration.
-3. Send a 2D goal pose in RViz and watch the local costmap and planned path.
+1. Install ROS 2 and Nav2 for your distribution, and TurtleBot3 simulation packages.
+2. Set `TURTLEBOT3_MODEL` (for example `burger` or `waffle`).
+3. Launch TurtleBot3 Gazebo simulation, SLAM Toolbox for mapping, then Nav2 navigation.
+4. Send a navigation goal in RViz and check that the robot plans and follows a path.
 
-Exact launch commands and parameters will be added once they are cleaned up.
+Exact launch commands depend on the ROS 2 distribution and workspace setup, so they are not pinned here yet.
 
 ## Status and limits
 
-- Simulation only; nothing here has been validated on a real robot.
-- The predictive critic is planned, not implemented.
-- Baseline numbers are from a single run and are not yet a proper measured comparison.
+- Simulation only; no hardware validation.
+- Predictive prototype implemented on 2027-01-01 using ground-truth pedestrian tracking; not yet better than stock DWB, and not validated with real perception.
+- Baseline numbers are from three same-route runs (36 s / 15 s / 11 s); this is not yet a proper benchmark.
