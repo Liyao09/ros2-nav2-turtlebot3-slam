@@ -3,3 +3,6 @@ date,variant,scenario,pedestrians,pedestrian_speed_mps,goal_reached,collision,ti
 2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,36,,"run 1 of 3; recoveries 4; oscillation near pillars and pedestrian; distance remaining 0.05 m",
 2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,15,,"run 2 of 3; recoveries 0; smooth run; distance remaining 0.18 m",
 2027-01-01,stock DWB,"start (-0.5,0) to goal (2.5,-1) pedestrian crossing x=1.2",1,0.48,yes,no,11,,"run 3 of 3; recoveries 0; distance remaining 0.24 m",
+2026-12-31,stock DWB,exploratory mixed segments not same route,1,0.48,yes,no,25,,"exploratory run; panel time only; video mixed return or next-goal segment; recoveries not recorded; excluded from formal comparison",
+2026-12-31,stock DWB,exploratory mixed segments not same route,1,0.48,yes,no,21,,"exploratory run; panel time only; video mixed return or next-goal segment; recoveries not recorded; excluded from formal comparison",
+2026-12-31,stock DWB,exploratory mixed segments not same route,1,0.48,yes,no,13,,"exploratory run; panel time only; video mixed return or next-goal segment; recoveries not recorded; excluded from formal comparison",
