@@ -12,32 +12,30 @@ A small student project: TurtleBot3 navigation and mapping in Gazebo, using ROS 
 - Simulation only (Gazebo); no hardware validation has been done.
 - Baseline: 3 navigation goals reached in simulation.
 - One dynamic-pedestrian baseline demo completed with stock DWB.
-- Predictive DWB is designed but not implemented yet.
-- Stratified corridor experiments (1/3/5 pedestrians, 0.5/1.0/1.5 m/s) are planned but not run yet, so there are no comparative results so far.
-
-## Stack
-
-ROS 2, Nav2 (DWB local controller), SLAM Toolbox, TurtleBot3, Gazebo simulation.
+- The predictive critic described below is designed but not yet implemented; it is not running in the demo above.
 
 ## Baseline results
 
-Baseline simulation: 3 navigation goals reached. A dynamic-pedestrian baseline demo with stock DWB is included above. No predictive-DWB or stratified-experiment results yet.
+The stock-DWB baseline is recorded in `results/baseline_runs.csv`. So far that is a single run (2026-12-29) in which the robot reached the goal with no collision, against one pedestrian moving at a nominal ~0.48 m/s. The pedestrian speed is the nominal value from the motion script, and time-to-goal and minimum distance were not recorded for that run, so it is not yet a measured baseline table. There are no predictive-variant results yet. On 2027-01-01, three formal same-route stock DWB runs (start (-0.5, 0) to goal (2.5, -1), pedestrian crossing at x=1.2) all reached the goal in 36s (4 recoveries), 15s and 11s; recorded in `results/baseline_runs.csv`.
 
-## Next
+## Planned improvement: predictive critic
 
-- Verify the reproducible baseline setup end to end and record package versions.
-- Implement dynamic obstacle prediction for DWB (1–2 s horizon, lidar multi-frame velocity estimation), with stock-DWB fallback.
-- Run the stratified corridor experiments and report the results, including negative ones.
+Next step: add a predictive critic to DWB that scores trajectories by where a moving pedestrian is expected to be over a short time horizon, rather than only where it is now. The aim is earlier, smoother avoidance of moving obstacles. This is a design at this stage — no code for it is in this repo yet, and it has not been tested against the baseline.
 
-## Core files
+## Stack
 
-- [Reproduce the DWB baseline](docs/REPRODUCE.md) — launch, pedestrian spawn, and goal commands
-- [Baseline results record](results/README.md)
-- [Scripts](scripts/)
-- [Proposal summary](proposal-summary.md)
+- ROS 2, Nav2 (DWB local planner), SLAM Toolbox, TurtleBot3, Gazebo
 
-Older working notes are still under `docs/`, but they may not all be up to date; the links above are the ones I maintain.
+## How to run
 
-## Contact
+1. Launch the TurtleBot3 Gazebo world.
+2. Bring up SLAM Toolbox and Nav2 with the TurtleBot3 configuration.
+3. Send a 2D goal pose in RViz and watch the local costmap and planned path.
 
-GitHub: @Liyao09
+Exact launch commands and parameters will be added once they are cleaned up.
+
+## Status and limits
+
+- Simulation only; nothing here has been validated on a real robot.
+- The predictive critic is planned, not implemented.
+- Baseline numbers are from a single run and are not yet a proper measured comparison.
