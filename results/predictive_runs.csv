@@ -1,0 +1,4 @@
+date,method,route,pedestrian,run,time_s,result,note
+2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,1,17.606,SUCCEEDED,
+2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,2,18.363,SUCCEEDED,
+2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,3,49.772,SUCCEEDED_WITH_SPIN_FAILURE,error 703 spin failed collision ahead
