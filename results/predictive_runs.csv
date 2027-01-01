@@ -5,3 +5,4 @@ date,method,route,pedestrian,run,time_s,result,note
 2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,4,70,SUCCEEDED,radius0.15
 2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,5,20,SUCCEEDED,radius0.15
 2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",x=1.2 speed~0.96m/s,6,16,SUCCEEDED,radius0.15
+2027-01-01,predictive_prototype_gt_1s_costmap,"(-0.5,0)->(2.5,-1.0)",3ped,7,23,SUCCEEDED,goal rejected x2 sim restart invalid runs1-2
